@@ -164,7 +164,7 @@ flowchart LR
 ## Deep-Dive Accordion
 
 <details>
-<summary><strong>💻 Terminal Preview &amp; Interactive Hotkeys</strong></summary>
+<summary><strong>Terminal Preview &amp; Interactive Hotkeys</strong></summary>
 <br />
 
 <div align="center">
@@ -182,7 +182,7 @@ flowchart LR
 </details>
 
 <details>
-<summary><strong>📦 All Installation Methods &amp; Official SDKs</strong></summary>
+<summary><strong>All Installation Methods &amp; Official SDKs</strong></summary>
 <br />
 
 | Manager / Runtime | Command |
@@ -197,7 +197,7 @@ flowchart LR
 </details>
 
 <details>
-<summary><strong>⚙️ Full <code>pulse.toml</code> Example &amp; CLI Commands</strong></summary>
+<summary><strong>Full <code>pulse.toml</code> Example &amp; CLI Commands</strong></summary>
 <br />
 
 ```toml
@@ -227,7 +227,7 @@ watch = ["src/**"]
 </details>
 
 <details>
-<summary><strong>🗺️ Roadmap, Contributing &amp; FAQ</strong></summary>
+<summary><strong>Roadmap, Contributing &amp; FAQ</strong></summary>
 <br />
 
 - [x] Embedded OTLP gRPC &amp; HTTP collector with SQLite WAL
