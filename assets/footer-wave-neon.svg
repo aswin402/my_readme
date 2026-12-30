@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="Pulse Neon Footer Wave">
+  <defs>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0891B2"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,46 C220,96 420,4 640,48 C840,88 1020,18 1200,52 L1200,100 L0,100 Z" fill="url(#waveGrad)" opacity="0.22"/>
+  <path d="M0,62 C260,16 460,94 720,46 C940,8 1080,68 1200,44 L1200,100 L0,100 Z" fill="url(#waveGrad)" opacity="0.45"/>
+  <path d="M0,76 C300,42 540,98 840,62 C1020,42 1120,74 1200,66 L1200,100 L0,100 Z" fill="url(#waveGrad)" opacity="0.8"/>
+</svg>

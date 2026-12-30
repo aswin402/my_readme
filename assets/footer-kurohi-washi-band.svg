@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="1200" height="110" role="img" aria-label="Kurohi Spectrum Ribbon Wave Footer">
+  <defs>
+    <linearGradient id="ribbonWarm" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff2414"/>
+      <stop offset="35%" stop-color="#ff8c42"/>
+      <stop offset="65%" stop-color="#ffd07b"/>
+      <stop offset="85%" stop-color="#5ee6b0"/>
+      <stop offset="100%" stop-color="#78dcff"/>
+    </linearGradient>
+    <linearGradient id="ribbonCool" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c482ff"/>
+      <stop offset="35%" stop-color="#78dcff"/>
+      <stop offset="65%" stop-color="#5ee6b0"/>
+      <stop offset="100%" stop-color="#ff4533"/>
+    </linearGradient>
+  </defs>
+  <path d="M 0 60 C 260 22, 480 96, 760 44 C 960 8, 1080 62, 1200 36 L 1200 110 L 0 110 Z" fill="url(#ribbonCool)" opacity="0.22"/>
+  <path d="M 0 74 C 310 38, 560 102, 860 56 C 1030 30, 1120 72, 1200 58 L 1200 110 L 0 110 Z" fill="url(#ribbonWarm)" opacity="0.45"/>
+  <path d="M 0 88 C 280 72, 540 104, 840 82 C 1010 70, 1110 92, 1200 84 L 1200 110 L 0 110 Z" fill="#0c090a"/>
+  <!-- Top crisp accent ribbon -->
+  <path d="M 0 88 C 280 72, 540 104, 840 82 C 1010 70, 1110 92, 1200 84" fill="none" stroke="url(#ribbonWarm)" stroke-width="3"/>
+</svg>

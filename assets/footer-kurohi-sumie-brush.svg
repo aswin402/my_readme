@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="Kurohi Sumi-e Ink Brush and Hanko Seal Footer">
+  <defs>
+    <linearGradient id="brushGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0c090a" stop-opacity="0.2"/>
+      <stop offset="18%" stop-color="#161113" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#000000" stop-opacity="1"/>
+      <stop offset="82%" stop-color="#161113" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0c090a" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="emberSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff2414" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#ff2414"/>
+      <stop offset="60%" stop-color="#ff8c42"/>
+      <stop offset="100%" stop-color="#ffd07b" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Sweeping sumi-e ink horizon -->
+  <path d="M 30 68 C 190 42, 420 56, 620 50 C 820 44, 1020 58, 1170 46 C 1150 66, 980 76, 780 72 C 520 66, 260 88, 30 68 Z" fill="url(#brushGrad)"/>
+  <path d="M 90 76 C 320 62, 560 82, 860 64 C 990 56, 1080 62, 1140 58" fill="none" stroke="url(#emberSweep)" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Splatter ink accents -->
+  <circle cx="1015" cy="36" r="2.8" fill="#ff4533" opacity="0.8"/>
+  <circle cx="1032" cy="43" r="1.8" fill="#ff8c42" opacity="0.7"/>
+  <circle cx="186" cy="84" r="2.4" fill="#ff4533" opacity="0.65"/>
+
+  <!-- Traditional vermilion Hanko seal stamp -->
+  <g transform="translate(574, 30)">
+    <rect x="0" y="0" width="52" height="52" rx="6" fill="#c4160c" stroke="#ff4533" stroke-width="2"/>
+    <rect x="4" y="4" width="44" height="44" rx="3" fill="none" stroke="#f3ecea" stroke-width="1.4" stroke-opacity="0.85"/>
+    <text x="26" y="25" text-anchor="middle" fill="#f3ecea" font-family="serif" font-size="16" font-weight="700">黒</text>
+    <text x="26" y="43" text-anchor="middle" fill="#f3ecea" font-family="serif" font-size="16" font-weight="700">火</text>
+  </g>
+</svg>

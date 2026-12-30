@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Pulse Neon Banner">
+  <defs>
+    <linearGradient id="neonBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="50%" stop-color="#0D102B"/>
+      <stop offset="100%" stop-color="#071A26"/>
+    </linearGradient>
+    <linearGradient id="neonLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <radialGradient id="neonGlowA" cx="25%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="neonGlowB" cx="78%" cy="45%" r="45%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="280" rx="18" fill="url(#neonBg)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#neonGlowA)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#neonGlowB)"/>
+  <rect x="2" y="2" width="1196" height="276" rx="16" fill="none" stroke="url(#neonLine)" stroke-width="2" stroke-opacity="0.65"/>
+
+  <!-- Decorative background waveform -->
+  <path d="M 40 218 L 280 218 L 320 176 L 354 246 L 392 142 L 430 228 L 462 218 L 740 218 L 774 188 L 808 242 L 846 154 L 882 224 L 914 218 L 1160 218" fill="none" stroke="url(#neonLine)" stroke-width="2.5" stroke-opacity="0.35" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="600" y="114" text-anchor="middle" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="68" font-weight="900" letter-spacing="6">PULSE</text>
+  <rect x="445" y="130" width="310" height="3" rx="1.5" fill="url(#neonLine)"/>
+  <text x="600" y="168" text-anchor="middle" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">ULTRA-FAST LOCAL TELEMETRY · ZERO-CONFIG TRACE ENGINE</text>
+</svg>

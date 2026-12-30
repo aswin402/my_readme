@@ -1,0 +1,14 @@
+{
+  "name": "my-readme",
+  "version": "0.0.1",
+  "description": "README Style Lab — 23 GitHub README templates, Japanese Neo-Traditional Kurohi fusions, transparent-top illustrated wave footers, and a local Bun GitHub-style gallery previewer.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "preview": "bun preview/server.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aswin402/my_readme.git"
+  }
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Pulse Swiss Technical Manual Header Light">
+  <rect width="1200" height="220" fill="#FFFFFF"/>
+  <line x1="0" y1="1" x2="1200" y2="1" stroke="#18181B" stroke-width="2"/>
+  <line x1="0" y1="219" x2="1200" y2="219" stroke="#18181B" stroke-width="2"/>
+  <line x1="320" y1="0" x2="320" y2="220" stroke="#E4E4E7" stroke-width="1"/>
+  <line x1="880" y1="0" x2="880" y2="220" stroke="#E4E4E7" stroke-width="1"/>
+
+  <rect x="40" y="36" width="14" height="14" fill="#DC2626"/>
+  <text x="66" y="48" fill="#52525B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.5">SPECIFICATION / REV 2.4</text>
+  <text x="40" y="138" fill="#09090B" font-family="ui-sans-serif, Helvetica, Arial, sans-serif" font-size="72" font-weight="700" letter-spacing="-2.5">Pulse.</text>
+  <text x="40" y="182" fill="#52525B" font-family="ui-sans-serif, Helvetica, Arial, sans-serif" font-size="15">Telemetry &amp; Task Runtime</text>
+
+  <text x="356" y="78" fill="#09090B" font-family="ui-sans-serif, Helvetica, Arial, sans-serif" font-size="22" font-weight="600">Deterministic local observability</text>
+  <text x="356" y="108" fill="#52525B" font-family="ui-sans-serif, Helvetica, Arial, sans-serif" font-size="16">Single binary collector, SQLite WAL storage,</text>
+  <text x="356" y="132" fill="#52525B" font-family="ui-sans-serif, Helvetica, Arial, sans-serif" font-size="16">and sub-millisecond OTLP ingestion.</text>
+  <text x="356" y="182" fill="#71717A" font-family="ui-monospace, monospace" font-size="13">MIT LICENSE · RUST 1.85+ · ZERO DAEMONS</text>
+
+  <text x="916" y="64" fill="#71717A" font-family="ui-monospace, monospace" font-size="12">BINARY SIZE</text>
+  <text x="916" y="88" fill="#09090B" font-family="ui-monospace, monospace" font-size="20" font-weight="700">6.4 MB</text>
+  <text x="916" y="138" fill="#71717A" font-family="ui-monospace, monospace" font-size="12">P99 INGEST</text>
+  <text x="916" y="162" fill="#09090B" font-family="ui-monospace, monospace" font-size="20" font-weight="700">0.84 ms</text>
+</svg>

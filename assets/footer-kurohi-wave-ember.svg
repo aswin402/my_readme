@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="Kurohi Layered Ember Wave Footer">
+  <defs>
+    <linearGradient id="kWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff2414"/>
+      <stop offset="45%" stop-color="#ff4533"/>
+      <stop offset="78%" stop-color="#ff8c42"/>
+      <stop offset="100%" stop-color="#ffd07b"/>
+    </linearGradient>
+    <linearGradient id="kWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7a0e08"/>
+      <stop offset="50%" stop-color="#c4160c"/>
+      <stop offset="100%" stop-color="#a64600"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,48 C190,108 390,8 610,56 C830,102 1010,18 1200,54 L1200,120 L0,120 Z" fill="url(#kWave2)" opacity="0.28"/>
+  <path d="M0,66 C240,14 450,104 710,52 C940,10 1080,76 1200,46 L1200,120 L0,120 Z" fill="url(#kWave1)" opacity="0.52"/>
+  <path d="M0,84 C300,48 540,112 850,68 C1020,46 1120,82 1200,72 L1200,120 L0,120 Z" fill="url(#kWave1)" opacity="0.92"/>
+  <path d="M0,96 C260,82 520,114 820,90 C1020,76 1120,98 1200,92 L1200,120 L0,120 Z" fill="#0c090a" opacity="0.72"/>
+</svg>
