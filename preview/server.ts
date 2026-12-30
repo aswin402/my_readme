@@ -75,9 +75,29 @@ function listDocs(): DocEntry[] {
     docs.push({
       id: "CHANGELOG.md",
       group: "Overview",
-      title: "Changelog (v0.0.1)",
+      title: "Changelog (v0.1.0)",
       subtitle: "Release history & highlights",
       path: "CHANGELOG.md",
+    });
+  }
+
+  if (existsSync(path.join(ROOT, "TEMPLATE_README.md"))) {
+    docs.push({
+      id: "TEMPLATE_README.md",
+      group: "Overview",
+      title: "Blank Master Template",
+      subtitle: "Copy-paste #23 starter",
+      path: "TEMPLATE_README.md",
+    });
+  }
+
+  if (existsSync(path.join(ROOT, "PROMPT.md"))) {
+    docs.push({
+      id: "PROMPT.md",
+      group: "Overview",
+      title: "Portable AI Prompt",
+      subtitle: "Prompt + Neo-Traditional art",
+      path: "PROMPT.md",
     });
   }
 

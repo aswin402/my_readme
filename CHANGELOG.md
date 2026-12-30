@@ -6,6 +6,25 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ---
 
+## [0.1.0] - 2026-12-31
+
+Locked in **Variant #23 (`Kurohi Master Clean Final`)** as the official universal README standard and added a complete reuse toolkit (global AI agent skill, Bun CLI scaffolder, blank template, and portable prompt).
+
+### Added
+- **Reusable Agent Skill (`skill/kurohi-readme/`):** Self-contained `SKILL.md` encoding the exact Variant #23 layout rules, Kurohi `for-the-badge` palette tokens, Japanese Neo-Traditional hero art direction, bundled `TEMPLATE_README.md`, and bundled transparent-top Sumi-e wave PNG footers (`dark` & `light`).
+- **Zero-Dependency Bun CLI (`cli/kurohi-readme.ts` / `kurohi-readme`):**
+  - `kurohi-readme init [dir]` — Auto-detects `onpkg.json`, `package.json`, `Cargo.toml`, `pyproject.toml`, `.env.example` (with automatic secret flagging), `LICENSE`, and `git remote`, copies transparent-top Sumi-e wave footers into `assets/`, and scaffolds a clean zero-emoji Variant #23 `README.md`.
+  - `kurohi-readme prompt [dir]` — Generates project-tailored Dark Obsidian & Light Washi Japanese Neo-Traditional hero banner art prompts.
+  - `kurohi-readme install-skill` — Installs `skill/kurohi-readme/` globally into `~/.gemini/config/skills/kurohi-readme`.
+- **Blank Canonical Starter (`TEMPLATE_README.md`):** Clean `{{PLACEHOLDER}}` starter template ready for manual or automated adoption across any repo.
+- **Portable Master Prompt (`PROMPT.md`):** Copy-pasteable spec and hero banner art prompts usable in Antigravity, Zed Agent, Claude Code, Cursor, or Codex.
+
+### Changed
+- **Variant #23 (`templates/23-kurohi-master-clean/README.md`):** Removed remaining emojis from the Deep-Dive Accordion summaries so the final house template is 100% emoji-free.
+- **Local Previewer (`preview/server.ts`):** Added `TEMPLATE_README.md`, `PROMPT.md`, and `CHANGELOG.md` to the Overview sidebar.
+
+---
+
 ## [0.0.1] - 2026-12-31
 
 Initial public release of **README Style Lab** — a curated gallery of 23 GitHub README templates, custom Japanese Neo-Traditional Ink & Watercolor artwork styled in the [Kurohi](https://github.com/aswin402/kurohi) palette, modular GFM building blocks, and a local Bun browser previewer.

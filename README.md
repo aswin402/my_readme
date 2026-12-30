@@ -59,13 +59,25 @@
 
 ### Human Quick Start (15 Seconds)
 
+Use the **Kurohi Master (Clean Final)** CLI or launch the interactive 23-style gallery previewer:
+
 ```sh
 git clone https://github.com/aswin402/my_readme.git
 cd my_readme
+
+# Preview all 23 README styles locally at http://127.0.0.1:4173
 bun run preview
+
+# Install the global `kurohi-readme` AI agent skill + CLI command
+bun run install-skill
+bun link
+
+# Inside ANY other project repository:
+kurohi-readme init          # Scaffolds Variant #23 README.md + Sumi-e wave footers
+kurohi-readme prompt        # Prints custom Dark/Light Neo-Traditional hero banner prompts
 ```
 
-Open **`http://127.0.0.1:4173`** in your browser to compare all 23 styles side by side:
+In the browser previewer (`http://127.0.0.1:4173`):
 - Press <kbd>←</kbd> / <kbd>→</kbd> to step through templates
 - Press <kbd>t</kbd> to cycle **GitHub Dark → Kurohi OLED → Kurohi Washi → GitHub Light** (live-swaps `<picture>` banners, transparent-top wave footers, and Mermaid themes)
 - Press <kbd>f</kbd> to star favorites into your **★ Shortlist**, or <kbd>r</kbd> to inspect Raw Markdown
@@ -76,12 +88,12 @@ Open **`http://127.0.0.1:4173`** in your browser to compare all 23 styles side b
 ### For AI Coding Agents & LLMs
 
 > [!NOTE]
-> **Agent Reuse Workflow:** When creating or rewriting a `README.md` in another repository, use [`templates/23-kurohi-master-clean/README.md`](./templates/23-kurohi-master-clean/README.md) as the canonical house template and [`COMPONENTS.md`](./COMPONENTS.md) for optional swap-in sections.
+> **Agent Reuse Workflow:** Install the bundled [`skill/kurohi-readme/`](./skill/kurohi-readme/SKILL.md) skill (`bun run install-skill`) or paste [`PROMPT.md`](./PROMPT.md) into any coding assistant. Canonical blank template: [`TEMPLATE_README.md`](./TEMPLATE_README.md).
 
-**One-Line Adoption Prompt** *(paste into Claude Code, Antigravity, or Cursor)*:
+**One-Line Adoption Prompt** *(paste into Claude Code, Antigravity, Cursor, or Zed Agent)*:
 
 ```text
-Follow the layout, Kurohi for-the-badge shield palette (#0d090a labelColor with #ff2414 / #ff8c42 / #ffd07b / #5ee6b0 / #78dcff accents), emoji-free 2x2 Highlights, AI-Native Quick Start, Visual Benchmark Breakdown, Mermaid Execution Pipeline, Configuration & Secrets Contract, Deep-Dive Accordion, and transparent-top Sumi-e wave footer from `templates/23-kurohi-master-clean/README.md` to write this project's README.md.
+Use the kurohi-readme skill (or `https://github.com/aswin402/my_readme/blob/main/PROMPT.md`) to inspect this repository, copy the transparent-top Sumi-e wave footers into assets/, generate custom Dark Obsidian & Light Washi Japanese Neo-Traditional hero banners, and write a clean emoji-free Kurohi Master (Clean Final) README.md.
 ```
 
 ---
@@ -134,10 +146,18 @@ Custom combinations merging **Style 03** (Bento Showcase), **Style 06** (Thesis 
 ```text
 my_readme/
 ├── README.md                                  # Master gallery & catalog (styled after #23)
-├── CHANGELOG.md                               # Release history (v0.0.1+)
+├── TEMPLATE_README.md                         # Canonical blank Variant #23 starter template
+├── PROMPT.md                                  # Portable AI prompt + Neo-Traditional art briefs
+├── CHANGELOG.md                               # Release history (v0.1.0+)
 ├── COMPONENTS.md                              # Modular copy-pasteable README building blocks
 ├── LICENSE                                    # MIT License
-├── package.json                               # Version manifest (0.0.1) & `bun run preview`
+├── package.json                               # Version manifest (0.1.0), CLI bin & scripts
+├── cli/
+│   └── kurohi-readme.ts                       # Zero-dep Bun CLI (`init`, `prompt`, `install-skill`)
+├── skill/kurohi-readme/                       # Installable global AI Agent Skill package
+│   ├── SKILL.md
+│   ├── templates/TEMPLATE_README.md
+│   └── assets/footer-kurohi-sumie-waves-*.png
 ├── preview/                                   # Local Bun GitHub-style gallery previewer
 │   ├── server.ts                              # Zero-dependency Bun HTTP server
 │   └── index.html                             # 4-theme viewer with Mermaid, Alerts & Shortlist
@@ -168,10 +188,10 @@ my_readme/
 </details>
 
 <details>
-<summary><strong>Changelog &amp; Release Notes (<code>v0.0.1</code>)</strong></summary>
+<summary><strong>Changelog &amp; Release Notes (<code>v0.1.0</code>)</strong></summary>
 <br />
 
-See [`CHANGELOG.md`](./CHANGELOG.md) for the full `v0.0.1` release notes covering all 23 templates, custom Japanese Neo-Traditional artwork, transparent-top PNG footers, and the local Bun previewer.
+See [`CHANGELOG.md`](./CHANGELOG.md) for the full release history (`v0.0.1` → `v0.1.0`) covering all 23 templates, the global `kurohi-readme` AI skill, Bun CLI scaffolder, transparent-top PNG footers, and local previewer.
 
 </details>
 
@@ -179,7 +199,7 @@ See [`CHANGELOG.md`](./CHANGELOG.md) for the full `v0.0.1` release notes coverin
 
 <div align="center">
 
-<sub><strong>README Style Lab</strong> &middot; Version <code>0.0.1</code> &middot; <a href="./CHANGELOG.md">Changelog</a> &middot; <a href="./LICENSE">MIT License</a> &middot; <a href="#readme-top">Back to top ↑</a></sub>
+<sub><strong>README Style Lab</strong> &middot; Version <code>0.1.0</code> &middot; <a href="./CHANGELOG.md">Changelog</a> &middot; <a href="./LICENSE">MIT License</a> &middot; <a href="#readme-top">Back to top ↑</a></sub>
 
 <br /><br />
 <picture>
@@ -191,7 +211,7 @@ See [`CHANGELOG.md`](./CHANGELOG.md) for the full `v0.0.1` release notes coverin
 </div>
 
 <!-- MARKDOWN LINKS & IMAGES -->
-[version-shield]: https://img.shields.io/badge/VERSION-v0.0.1-ff2414?style=for-the-badge&labelColor=0d090a
+[version-shield]: https://img.shields.io/badge/VERSION-v0.1.0-ff2414?style=for-the-badge&labelColor=0d090a
 [changelog-url]: ./CHANGELOG.md
 [templates-shield]: https://img.shields.io/badge/TEMPLATES-23_STYLES-ff8c42?style=for-the-badge&labelColor=0d090a
 [fusions-shield]: https://img.shields.io/badge/KUROHI_FUSIONS-8_CUSTOM-ffd07b?style=for-the-badge&labelColor=0d090a

@@ -1,11 +1,17 @@
 {
-  "name": "my-readme",
-  "version": "0.0.1",
-  "description": "README Style Lab — 23 GitHub README templates, Japanese Neo-Traditional Kurohi fusions, transparent-top illustrated wave footers, and a local Bun GitHub-style gallery previewer.",
-  "private": true,
+  "name": "kurohi-readme",
+  "version": "0.1.0",
+  "description": "README Style Lab & Kurohi Master (Clean Final) scaffolder — 23 GitHub README templates, global AI agent skill, transparent-top Japanese Neo-Traditional wave footers, and a local Bun previewer.",
+  "private": false,
   "license": "MIT",
+  "bin": {
+    "kurohi-readme": "./cli/kurohi-readme.ts"
+  },
   "scripts": {
-    "preview": "bun preview/server.ts"
+    "preview": "bun preview/server.ts",
+    "init-readme": "bun cli/kurohi-readme.ts init",
+    "prompt": "bun cli/kurohi-readme.ts prompt",
+    "install-skill": "bun cli/kurohi-readme.ts install-skill"
   },
   "repository": {
     "type": "git",
